@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ data.title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+</nav>
+
+<div class="details-container">
+    <img src="{{ url_for('static', filename=data.image) }}">
+
+    <h1>{{ data.title }}</h1>
+    <h3>Starting from {{ data.price }}</h3>
+
+    <p>{{ data.description }}</p>
+
+   <a href="/book?destination={{ data.title }}" class="book-btn">Book Now</a>
+
+
+</div>
+
+</body>
+</html>

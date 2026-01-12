@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tours & Travels</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+     <a href="/admin-login">Admin</a>
+
+</nav>
+
+<h1 class="title-animate">Welcome to UK Tours and Travels</h1>
+<p>Explore uttarkhand with us 🛕🌄</p>
+
+<h2 class="title-animate">Popular Destinations</h2>
+
+<div class="card-container animate-cards">
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/mussoorie.jpg') }}">
+        <h3>Mussoorie</h3>
+        <p>Starting from ₹5,000</p> 
+         <!-- Book Now Button -->
+    <a href="/destination/mussoorie" class="book-btn">View Details</a>
+
+        
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/kedarnath.jpg') }}">
+        <h3>Kedarnath</h3>
+        <p>Starting from ₹10,000</p>  
+        <!-- Book Now Button -->
+   <a href="/destination/kedarnath" class="book-btn">View Details</a>
+
+    </div>
+
+    <div class="card">
+        <img src="{{ url_for('static', filename='images/rishikesh.jpg') }}">
+        <h3>Rishikesh</h3>
+        <p>Starting from ₹8,000</p>  
+        <!-- Book Now Button -->
+    <a href="/destination/rishikesh" class="book-btn">View Details</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>
